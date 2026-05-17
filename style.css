@@ -1,0 +1,215 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Orbitron', Arial, sans-serif; /* Futuristic font */
+}
+
+body {
+  background: radial-gradient(circle at top, #0a0a1a, #000);
+  color: #e0e0ff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  background: rgba(0,0,20,0.9);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #0ff;
+  box-shadow: 0 0 15px #0ff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #0ff;
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #0ff;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url('https://www.transparenttextures.com/patterns/stardust.png');
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #0ff;
+  text-shadow: 0 0 20px #0ff;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.btn {
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #0ff, #f0f);
+  color: black;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #0ff;
+}
+
+section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+/* Skills */
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.skill {
+  padding: 15px 30px;
+  background: rgba(0,0,40,0.8);
+  border: 1px solid #0ff;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #0ff;
+}
+
+.skill:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #0ff;
+}
+
+/* Projects */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: rgba(10,10,30,0.9);
+  border: 1px solid #f0f;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px #f0f;
+}
+
+.project-card h3 {
+  color: #f0f;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #f0f;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+details {
+  margin-top: 15px;
+  background: rgba(0,0,40,0.8);
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #0ff;
+}
+
+details summary {
+  cursor: pointer;
+  color: #0ff;
+  font-weight: bold;
+}
+
+/* Contact */
+#contact a {
+  color: #0ff;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-shadow: 0 0 10px #0ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skills-container {
+    flex-direction: column;
+  }
+}
+
+/* Starfield Background */
+body {
+  background: black;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.stars, .stars2, .stars3 {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: transparent;
+  z-index: -1;
+}
+
+.stars {
+  background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+  animation: moveStars 60s linear infinite;
+}
+
+.stars2 {
+  background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+  opacity: 0.5;
+  animation: moveStars 120s linear infinite;
+}
+
+.stars3 {
+  background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+  opacity: 0.3;
+  animation: moveStars 180s linear infinite;
+}
+
+@keyframes moveStars {
+  from { transform: translateY(0); }
+  to { transform: translateY(-1000px); }
+}
